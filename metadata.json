@@ -1,0 +1,6 @@
+{
+  "name": "Thermal Log",
+  "description": "A real-time ambient temperature logger featuring interactive charts, customizable simulation, and historical export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
